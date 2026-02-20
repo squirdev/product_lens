@@ -37,7 +37,7 @@ export default function HomePageContent() {
         />
 
         {/* Additional gradient overlay for better text readability */}
-        <div className="absolute inset-0 z-[1] bg-gradient-to-br from-[#0a0e27]/80 via-[#1a1f3a]/70 to-[#0a0e27]/80" />
+        <div className="absolute inset-0 z-[1] bg-gradient-to-br from-white/60 via-gray-50/50 to-white/60" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-8">
           <div className="flex flex-col items-center gap-12 lg:flex-row">
@@ -52,7 +52,7 @@ export default function HomePageContent() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="mb-6 text-4xl leading-tight font-bold tracking-tight text-white sm:text-5xl lg:text-6xl"
+                className="mb-6 text-4xl leading-tight font-bold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl"
               >
                 Turn Any Product Into an ISO-Compliant Sustainability Report — In Minutes.
               </motion.h1>
@@ -60,7 +60,7 @@ export default function HomePageContent() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="mx-auto mb-8 max-w-2xl text-lg text-white/90 sm:text-xl lg:mx-0"
+                className="mx-auto mb-8 max-w-2xl text-lg text-gray-700 sm:text-xl lg:mx-0"
               >
                 ProductLens.ai uses AI-powered computer vision to transform product images into lifecycle carbon assessment, environmental impact analysis, supply-chain mapping, with quantifiable decarbonisation strategies aligned based on ISO standards and IPCC frameworks (patent pending).
               </motion.p>
@@ -72,7 +72,7 @@ export default function HomePageContent() {
               >
                 <Button
                   size="lg"
-                  className="rounded-full border-0 bg-gradient-to-r from-[#0066ff] to-[#00d4aa] px-8 text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-95"
+                  className="rounded-full border-0 bg-gradient-to-r from-purple-600 via-purple-500 to-pink-500 px-8 text-white shadow-lg shadow-purple-500/30 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/40 active:scale-95"
                   type="button"
                   onClick={(e) => {
                     e.preventDefault();
@@ -90,7 +90,7 @@ export default function HomePageContent() {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="rounded-full border-2 border-white/50 bg-transparent px-8 text-white transition-all duration-300 hover:scale-105 hover:border-white hover:bg-white/20 hover:text-white active:scale-95"
+                  className="rounded-full border-2 border-gray-300 bg-transparent px-8 text-gray-700 transition-all duration-300 hover:scale-105 hover:border-purple-500 hover:bg-purple-50 hover:text-purple-600 active:scale-95"
                   type="button"
                   onClick={(e) => {
                     e.preventDefault();
@@ -298,7 +298,7 @@ export default function HomePageContent() {
               {/* Animated Connecting Timeline Line - Hidden on mobile, visible on desktop */}
               <div className="absolute top-24 left-1/2 hidden h-1 w-2/3 -translate-x-1/2 overflow-hidden rounded-full bg-gray-200/30 md:block lg:top-32">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-[#0066ff] via-[#00d4aa] to-[#0066ff]"
+                  className="h-full bg-gradient-to-r from-purple-600 via-pink-500 to-purple-600"
                   initial={{ width: '0%' }}
                   whileInView={{ width: '100%' }}
                   viewport={{ once: true }}
@@ -306,7 +306,7 @@ export default function HomePageContent() {
                 />
                 {/* Animated glow effect on timeline */}
                 <motion.div
-                  className="absolute inset-0 bg-gradient-to-r from-[#0066ff] via-[#00d4aa] to-[#0066ff] opacity-50 blur-sm"
+                  className="absolute inset-0 bg-gradient-to-r from-purple-600 via-pink-500 to-purple-600 opacity-50 blur-sm"
                   animate={{ opacity: [0.3, 0.6, 0.3] }}
                   transition={{ duration: 2, repeat: Infinity }}
                 />
@@ -319,21 +319,21 @@ export default function HomePageContent() {
                     title: 'Upload',
                     icon: '📤',
                     description: 'Simply drag and drop a product image (JPG, JPEG, or PNG). No technical data sheets required. Our computer vision engine does the rest.',
-                    gradient: 'from-[#0066ff] to-[#0099ff]',
+                    gradient: 'from-purple-600 to-purple-500',
                   },
                   {
                     number: '2',
                     title: 'Analyse',
                     icon: '🔍',
                     description: 'ProductLens identifies materials, components, and weight distribution using patent-pending AI vision analysis. It cross-references trusted open-source environmental databases globally to generate accurate carbon emission factors.',
-                    gradient: 'from-[#00aaff] to-[#00d4aa]',
+                    gradient: 'from-purple-500 to-pink-500',
                   },
                   {
                     number: '3',
                     title: 'Report',
                     icon: '📊',
                     description: 'Receive a comprehensive, ISO & IPCC-compliant report covering lifecycle emissions, environmental impact analyses, supply-chain traceability, decarbonisation priorities, and regulatory indicators — ready to share with stakeholders, regulators, or procurement teams.',
-                    gradient: 'from-[#00d4aa] to-[#00ff88]',
+                    gradient: 'from-pink-500 to-pink-400',
                   },
                 ].map((step, index) => (
                   <motion.div
@@ -357,7 +357,7 @@ export default function HomePageContent() {
                         whileInView={{ scale: 1 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: index * 0.2 + 0.3 }}
-                        className="absolute top-1/2 left-1/2 hidden h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] shadow-lg shadow-[#0066ff]/50 md:block"
+                        className="absolute top-1/2 left-1/2 hidden h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 shadow-lg shadow-purple-600/50 md:block"
                       />
 
                       {/* Glowing Particle Rings */}
@@ -366,8 +366,8 @@ export default function HomePageContent() {
                         animate={{ rotate: 360 }}
                         transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
                       >
-                        <div className="absolute h-24 w-24 rounded-full border border-[#0066ff]/20" />
-                        <div className="absolute h-28 w-28 rounded-full border border-[#00d4aa]/20" />
+                        <div className="absolute h-24 w-24 rounded-full border border-purple-600/20" />
+                        <div className="absolute h-28 w-28 rounded-full border border-pink-500/20" />
                       </motion.div>
 
                       {/* Main Badge with Enhanced Glow */}
@@ -375,7 +375,7 @@ export default function HomePageContent() {
                         initial={{ scale: 0, rotate: -180 }}
                         whileInView={{ scale: 1, rotate: 0 }}
                         viewport={{ once: true }}
-                        className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] text-3xl font-bold text-white shadow-xl shadow-[#0066ff]/30"
+                        className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-3xl font-bold text-white shadow-xl shadow-purple-600/30"
                         whileHover={{ scale: 1.15, rotate: [0, -10, 10, -10, 0] }}
                         transition={{
                           duration: 0.6,
@@ -386,7 +386,7 @@ export default function HomePageContent() {
                       >
                         {/* Pulsing Glow Effect */}
                         <motion.div
-                          className="absolute inset-0 rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] opacity-75 blur-xl"
+                          className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 opacity-75 blur-xl"
                           animate={{ scale: [1, 1.3, 1], opacity: [0.5, 0.8, 0.5] }}
                           transition={{ duration: 2, repeat: Infinity, delay: index * 0.3 }}
                         />
@@ -516,7 +516,7 @@ export default function HomePageContent() {
 
                         {/* Progress Indicator Bar */}
                         <motion.div
-                          className="absolute bottom-0 left-0 h-1 rounded-b-2xl bg-gradient-to-r from-[#0066ff] to-[#00d4aa]"
+                          className="absolute bottom-0 left-0 h-1 rounded-b-2xl bg-gradient-to-r from-purple-600 to-pink-500"
                           initial={{ width: '0%' }}
                           whileInView={{ width: '100%' }}
                           viewport={{ once: true }}
@@ -543,7 +543,7 @@ export default function HomePageContent() {
                         >
                           {/* Arrow Glow */}
                           <motion.div
-                            className="absolute inset-0 rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] opacity-50 blur-md"
+                            className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 opacity-50 blur-md"
                             animate={{ scale: [1, 1.3, 1], opacity: [0.3, 0.6, 0.3] }}
                             transition={{ duration: 2, repeat: Infinity }}
                           />
@@ -552,13 +552,13 @@ export default function HomePageContent() {
                             height="50"
                             viewBox="0 0 40 40"
                             fill="none"
-                            className="relative z-10 text-[#00d4aa] drop-shadow-lg"
+                            className="relative z-10 text-pink-500 drop-shadow-lg"
                           >
                             {/* Arrow Path with Gradient */}
                             <defs>
                               <linearGradient id={`arrowGradient-${index}`} x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" stopColor="#0066ff" />
-                                <stop offset="100%" stopColor="#00d4aa" />
+                                <stop offset="0%" stopColor="#9333EA" />
+                                <stop offset="100%" stopColor="#EC4899" />
                               </linearGradient>
                             </defs>
                             <motion.path
@@ -577,7 +577,7 @@ export default function HomePageContent() {
                               cx="25"
                               cy="20"
                               r="3"
-                              fill="#00d4aa"
+                              fill="#EC4899"
                               animate={{ scale: [1, 1.5, 1], opacity: [1, 0.5, 1] }}
                               transition={{ duration: 1, repeat: Infinity, delay: index * 0.3 }}
                             />
@@ -595,7 +595,7 @@ export default function HomePageContent() {
 
       {/* Problem Section */}
       <AnimatedSection>
-        <section className="relative mt-36 overflow-hidden bg-gradient-to-br from-[#0a0e27] via-[#1a1f3a] to-[#0a0e27] pt-12 pb-12 sm:pt-20 sm:pb-20 lg:pt-24 lg:pb-32">
+        <section className="relative mt-36 overflow-hidden bg-gradient-to-br from-gray-50 via-white to-gray-50 pt-12 pb-12 sm:pt-20 sm:pb-20 lg:pt-24 lg:pb-32">
           {/* Background Decoration */}
           <div className="absolute inset-0 overflow-hidden">
             <motion.div
@@ -620,7 +620,7 @@ export default function HomePageContent() {
                 repeat: Infinity,
                 ease: 'easeInOut',
               }}
-              className="absolute -right-24 -bottom-24 h-[300px] w-[300px] rounded-full bg-gradient-to-br from-[#00d4aa]/10 to-transparent blur-3xl sm:-right-48 sm:-bottom-48 sm:h-[500px] sm:w-[500px]"
+              className="absolute -right-24 -bottom-24 h-[300px] w-[300px] rounded-full bg-gradient-to-br from-pink-500/10 to-transparent blur-3xl sm:-right-48 sm:-bottom-48 sm:h-[500px] sm:w-[500px]"
             />
           </div>
 
@@ -639,7 +639,7 @@ export default function HomePageContent() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.2 }}
-                  className="mb-4 text-2xl font-bold tracking-tight text-white sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl"
+                  className="mb-4 text-2xl font-bold tracking-tight text-gray-900 sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl"
                 >
                   LCA Compliance Used to Take Months. Now It Takes Minutes.
                 </motion.h2>
@@ -649,7 +649,7 @@ export default function HomePageContent() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  className="mb-6 text-base leading-relaxed text-white/90 sm:mb-8 sm:text-lg"
+                  className="mb-6 text-base leading-relaxed text-gray-700 sm:mb-8 sm:text-lg"
                 >
                   Traditional lifecycle assessments are expensive, slow, and require specialised consultants. Regulatory pressure is increasing — the EU, UK, and major procurement bodies now demand documented environmental disclosures. ProductLens removes the bottleneck.
                 </motion.p>
@@ -659,7 +659,7 @@ export default function HomePageContent() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.6, type: 'spring' }}
-                  className="mb-6 text-lg leading-relaxed font-semibold text-white sm:mb-8 sm:text-xl md:text-2xl"
+                  className="mb-6 text-lg leading-relaxed font-semibold text-gray-900 sm:mb-8 sm:text-xl md:text-2xl"
                 >
                   Upload a photo. Get a full, audit-ready analysis.
                 </motion.p>
@@ -676,7 +676,7 @@ export default function HomePageContent() {
                     <Button
                       size="lg"
                       type="button"
-                      className="w-full rounded-full border-0 bg-gradient-to-r from-[#0066ff] to-[#00d4aa] px-6 text-white shadow-lg transition-all duration-300 hover:shadow-xl sm:w-auto sm:px-8"
+                      className="w-full rounded-full border-0 bg-gradient-to-r from-purple-600 via-purple-500 to-pink-500 px-6 text-white shadow-lg shadow-purple-500/30 transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/40 sm:w-auto sm:px-8"
                       onClick={(e) => {
                         e.preventDefault();
                         e.stopPropagation();
@@ -695,7 +695,7 @@ export default function HomePageContent() {
                     <Button
                       variant="outline"
                       size="lg"
-                      className="w-full rounded-full border-2 border-white/50 bg-transparent px-6 text-white transition-all duration-300 hover:border-white hover:bg-white/20 hover:text-white sm:w-auto sm:px-8"
+                      className="w-full rounded-full border-2 border-gray-300 bg-transparent px-6 text-gray-700 transition-all duration-300 hover:border-purple-500 hover:bg-purple-50 hover:text-purple-600 sm:w-auto sm:px-8"
                       asChild
                     >
                       <Link href="#contact">Schedule Demo</Link>
@@ -755,7 +755,7 @@ export default function HomePageContent() {
               { number: '24/7', label: 'Available' },
             ].map(stat => (
               <div key={stat.label} className="text-center">
-                <div className="mb-1 text-2xl font-bold text-[#0066ff] sm:mb-2 sm:text-3xl lg:text-4xl">
+                <div className="mb-1 text-2xl font-bold text-purple-600 sm:mb-2 sm:text-3xl lg:text-4xl">
                   {stat.number}
                 </div>
                 <div className="text-xs text-muted-foreground sm:text-sm lg:text-base">{stat.label}</div>
@@ -767,7 +767,7 @@ export default function HomePageContent() {
 
       {/* Metrics / Social Proof Section */}
       <AnimatedSection>
-        <section className="bg-gradient-to-br from-[#0a0e27] to-[#1a1f3a] py-20 text-white sm:py-24">
+        <section className="bg-gradient-to-br from-gray-50 to-white py-20 sm:py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -776,7 +776,7 @@ export default function HomePageContent() {
               transition={{ duration: 0.6 }}
               className="mx-auto mb-16 max-w-2xl text-center"
             >
-              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                 The Numbers Behind Every Report
               </h2>
             </motion.div>
@@ -814,7 +814,7 @@ export default function HomePageContent() {
                     whileInView={{ scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, type: 'spring', stiffness: 200 }}
-                    className="mb-3 text-3xl font-bold text-[#0066ff] sm:text-4xl"
+                    className="mb-3 text-3xl font-bold text-purple-600 sm:text-4xl"
                   >
                     <AnimatedCounter value={metric.number} />
                   </motion.div>
@@ -828,7 +828,7 @@ export default function HomePageContent() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="mt-8 text-center text-sm text-white/90"
+              className="mt-8 text-center text-sm text-gray-600"
             >
               Results are product-specific. Upload your product to generate your analysis.
             </motion.p>
@@ -858,25 +858,25 @@ export default function HomePageContent() {
                   title: 'Product Designers & Engineers',
                   description: 'Validate material choices during the design phase — before manufacturing begins. Identify high-emission components early and model alternatives instantly.',
                   icon: '🎨',
-                  gradient: 'from-[#0066ff] to-[#0099ff]',
+                  gradient: 'from-purple-600 to-purple-500',
                 },
                 {
                   title: 'Sustainability & ESG Teams',
                   description: 'Generate audit-ready documentation for CSRD, ISO 14044, and procurement questionnaires without weeks of consultant engagement.',
                   icon: '🌱',
-                  gradient: 'from-[#00aaff] to-[#00d4aa]',
+                  gradient: 'from-purple-500 to-pink-500',
                 },
                 {
                   title: 'Manufacturers & Suppliers',
                   description: 'Demonstrate environmental credentials to customers and regulatory bodies. Stay ahead of carbon border adjustment mechanisms and extended producer responsibility legislation.',
                   icon: '🏭',
-                  gradient: 'from-[#00d4aa] to-[#00ff88]',
+                  gradient: 'from-pink-500 to-pink-400',
                 },
                 {
                   title: 'Procurement & Compliance Officers',
                   description: 'Screen supplier products for environmental risk and compliance alignment. Compare products side-by-side across lifecycle stages.',
                   icon: '📋',
-                  gradient: 'from-[#0066ff] to-[#00d4aa]',
+                  gradient: 'from-purple-600 to-pink-500',
                 },
               ].map((useCase, index) => (
                 <motion.div
@@ -971,11 +971,11 @@ export default function HomePageContent() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="group relative mb-12 overflow-hidden rounded-2xl bg-gradient-to-br from-[#0066ff]/10 via-[#00aaff]/10 to-[#00d4aa]/10 p-8 shadow-lg"
+              className="group relative mb-12 overflow-hidden rounded-2xl bg-gradient-to-br from-purple-600/10 via-purple-500/10 to-pink-500/10 p-8 shadow-lg"
             >
               {/* Animated Background Gradient */}
               <motion.div
-                className="absolute inset-0 bg-gradient-to-r from-[#0066ff]/20 via-[#00d4aa]/20 to-[#0066ff]/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                className="absolute inset-0 bg-gradient-to-r from-purple-600/20 via-pink-500/20 to-purple-600/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                 animate={{
                   backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'],
                 }}
@@ -1000,7 +1000,7 @@ export default function HomePageContent() {
                     >
                       {/* Badge Glow Effect */}
                       <motion.div
-                        className="absolute inset-0 rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] opacity-0 blur-md transition-opacity duration-300 group-hover/badge:opacity-30"
+                        className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 opacity-0 blur-md transition-opacity duration-300 group-hover/badge:opacity-30"
                         animate={{ scale: [1, 1.2, 1] }}
                         transition={{ duration: 2, repeat: Infinity, delay: sectorIndex * 0.2 }}
                       />
@@ -1020,7 +1020,7 @@ export default function HomePageContent() {
             >
               {/* Animated Background Gradient */}
               <motion.div
-                className="absolute inset-0 bg-gradient-to-br from-[#0066ff]/5 via-[#00aaff]/5 to-[#00d4aa]/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                className="absolute inset-0 bg-gradient-to-br from-purple-600/5 via-purple-500/5 to-pink-500/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                 animate={{
                   backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'],
                 }}
@@ -1063,7 +1063,7 @@ export default function HomePageContent() {
                       className="group/item flex items-start gap-3"
                     >
                       <motion.span
-                        className="mt-1 text-2xl text-[#00d4aa]"
+                        className="mt-1 text-2xl text-pink-500"
                         animate={{ scale: [1, 1.2, 1] }}
                         transition={{ duration: 2, repeat: Infinity, delay: outcomeIndex * 0.3 }}
                       >
@@ -1074,7 +1074,7 @@ export default function HomePageContent() {
                   ))}
                 </ul>
                 <motion.p
-                  className="mt-6 rounded-lg bg-gradient-to-r from-[#0066ff]/10 to-[#00d4aa]/10 p-4 text-center font-bold text-foreground"
+                  className="mt-6 rounded-lg bg-gradient-to-r from-purple-600/10 to-pink-500/10 p-4 text-center font-bold text-foreground"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -1169,9 +1169,9 @@ export default function HomePageContent() {
                 <motion.div
                   className={`relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border-2 ${
                     plan.popular
-                      ? 'border-[#0066ff] bg-white shadow-2xl'
+                      ? 'border-purple-600 bg-white shadow-2xl'
                       : 'border-border bg-white'
-                  } p-8 transition-all duration-500 group-hover:border-[#0066ff] group-hover:shadow-2xl`}
+                  } p-8 transition-all duration-500 group-hover:border-purple-600 group-hover:shadow-2xl`}
                   style={{
                     transformStyle: 'preserve-3d',
                   }}
@@ -1232,7 +1232,7 @@ export default function HomePageContent() {
                           className="group/item flex items-start gap-2"
                         >
                           <motion.span
-                            className="mt-0.5 text-xl font-bold text-[#00d4aa]"
+                            className="mt-0.5 text-xl font-bold text-pink-500"
                             animate={{ scale: [1, 1.2, 1] }}
                             transition={{ duration: 2, repeat: Infinity, delay: featureIndex * 0.2 }}
                           >
@@ -1256,7 +1256,7 @@ export default function HomePageContent() {
                       ? (
                           <Button
                             variant="outline"
-                            className="w-full rounded-full border-2 border-[#0066ff] text-[#0066ff] transition-all duration-300 hover:bg-[#0066ff] hover:text-white hover:shadow-xl"
+                            className="w-full rounded-full border-2 border-purple-600 text-purple-600 transition-all duration-300 hover:bg-purple-600 hover:text-white hover:shadow-xl"
                             asChild
                           >
                             <Link href={plan.link}>
@@ -1334,33 +1334,33 @@ export default function HomePageContent() {
       {/* <FaqSection /> */}
 
       {/* Contact Section */}
-      <section id="contact" className="bg-gradient-to-br from-[#0a0e27] to-[#1a1f3a] py-20 text-white sm:py-24">
+      <section id="contact" className="bg-gradient-to-br from-gray-50 to-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto mb-12 max-w-2xl text-center">
-            <h2 className="mb-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="mb-4 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
               Get In Touch
             </h2>
-            <p className="mx-auto max-w-xl text-white/90">
+            <p className="mx-auto max-w-xl text-gray-700">
               Have questions or want to schedule a demo? Our team is here to help you get started with Product Lens.
             </p>
           </div>
 
           <div className="flex flex-col flex-wrap items-center justify-center gap-12 sm:flex-row">
             <div className="flex flex-col items-center gap-2">
-              <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] text-2xl">
+              <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-2xl">
                 📧
               </div>
               <strong className="text-lg">Email</strong>
-              <a href="mailto:info@productlens.ai" className="text-[#00d4aa] hover:underline">
+              <a href="mailto:info@productlens.ai" className="text-pink-500 hover:underline">
                 contact@eco-solutise.com
               </a>
             </div>
             <div className="flex flex-col items-center gap-2">
-              <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d4aa] text-2xl">
+              <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-2xl">
                 📞
               </div>
               <strong className="text-lg">Phone</strong>
-              <a href="tel:+6512345678" className="text-[#00d4aa] hover:underline">
+              <a href="tel:+6512345678" className="text-pink-500 hover:underline">
                 +65 9028 9450
               </a>
             </div>
